@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+langchain
+pdfplumber
+langchain-community
+faiss-cpu
+python-dotenv
+langchain-ollama
+langchain-openai
+python-docx
+pandas
+openpyxl

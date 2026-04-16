@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+db_indexes/
+faiss_index/
+generados/
+
+# Node / JS
+frontend/node_modules/
+frontend/dist/
+.vscode/
+
+# Project Specific
+chats.json
+*.bak
+*.tmp
